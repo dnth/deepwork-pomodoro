@@ -8,7 +8,7 @@ import { Rows3, Columns3, Moon, Sun } from "lucide-react"
 import { useState, useEffect } from "react"
 import { DailyQuote } from "@/components/daily-quote"
 import { useLayout } from "@/hooks/use-layout"
-import { useTheme } from "next-themes"
+import { useTheme } from "@/hooks/use-theme"
 import Image from "next/image"
 
 export default function Home() {
@@ -152,13 +152,13 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="relative z-10 p-4 sm:p-6">
-        <div className="text-center text-theme-text-secondary text-sm">
+        <div className="text-center text-white text-sm">
           Made by{' '}
           <a
             href="https://dicksonneoh.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-theme-text-primary hover:underline"
+            className="text-white hover:underline"
           >
             Dickson Neoh
           </a>
@@ -167,12 +167,12 @@ export default function Home() {
             href="https://www.buymeacoffee.com/dicksonneoh"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-theme-text-primary hover:underline"
+            className="text-white hover:underline"
           >
             Buy me a coffee
           </a>
         </div>
-        <div className="text-center text-theme-text-secondary text-xs mt-2">
+        <div className="text-center text-white text-xs mt-2">
           © 2025 Dickson Neoh. All rights reserved.
         </div>
       </footer>

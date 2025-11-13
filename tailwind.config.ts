@@ -25,75 +25,80 @@ const config: Config = {
         '32': '128px', // 128px
       },
       colors: {
-        background: 'hsl(var(--background))',
-        foreground: 'hsl(var(--foreground))',
+        background: 'var(--background)',
+        foreground: 'var(--foreground)',
         card: {
-          DEFAULT: 'hsl(var(--card))',
-          foreground: 'hsl(var(--card-foreground))'
+          DEFAULT: 'var(--card)',
+          foreground: 'var(--card-foreground)'
         },
         popover: {
-          DEFAULT: 'hsl(var(--popover))',
-          foreground: 'hsl(var(--popover-foreground))'
+          DEFAULT: 'var(--popover)',
+          foreground: 'var(--popover-foreground))'
         },
         primary: {
-          DEFAULT: 'hsl(var(--primary))',
-          foreground: 'hsl(var(--primary-foreground))'
+          DEFAULT: 'var(--primary)',
+          foreground: 'var(--primary-foreground)'
         },
         secondary: {
-          DEFAULT: 'hsl(var(--secondary))',
-          foreground: 'hsl(var(--secondary-foreground))'
+          DEFAULT: 'var(--secondary)',
+          foreground: 'var(--secondary-foreground)'
         },
         muted: {
-          DEFAULT: 'hsl(var(--muted))',
-          foreground: 'hsl(var(--muted-foreground))'
+          DEFAULT: 'var(--muted)',
+          foreground: 'var(--muted-foreground)'
         },
         accent: {
-          DEFAULT: 'hsl(var(--accent))',
-          foreground: 'hsl(var(--accent-foreground))'
+          DEFAULT: 'var(--accent)',
+          foreground: 'var(--accent-foreground)'
         },
         destructive: {
-          DEFAULT: 'hsl(var(--destructive))',
-          foreground: 'hsl(var(--destructive-foreground))'
+          DEFAULT: 'var(--destructive)',
+          foreground: 'var(--destructive-foreground)'
         },
-        border: 'hsl(var(--border))',
-        input: 'hsl(var(--input))',
-        ring: 'hsl(var(--ring))',
+        border: 'var(--border)',
+        input: 'var(--input)',
+        ring: 'var(--ring)',
         chart: {
-          '1': 'hsl(var(--chart-1))',
-          '2': 'hsl(var(--chart-2))',
-          '3': 'hsl(var(--chart-3))',
-          '4': 'hsl(var(--chart-4))',
-          '5': 'hsl(var(--chart-5))'
+          '1': 'var(--chart-1)',
+          '2': 'var(--chart-2)',
+          '3': 'var(--chart-3)',
+          '4': 'var(--chart-4)',
+          '5': 'var(--chart-5)'
         },
         sidebar: {
-          DEFAULT: 'hsl(var(--sidebar-background))',
-          foreground: 'hsl(var(--sidebar-foreground))',
-          primary: 'hsl(var(--sidebar-primary))',
-          'primary-foreground': 'hsl(var(--sidebar-primary-foreground))',
-          accent: 'hsl(var(--sidebar-accent))',
-          'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
-          border: 'hsl(var(--sidebar-border))',
-          ring: 'hsl(var(--sidebar-ring))'
+          DEFAULT: 'var(--sidebar)',
+          foreground: 'var(--sidebar-foreground)',
+          primary: 'var(--sidebar-primary)',
+          'primary-foreground': 'var(--sidebar-primary-foreground)',
+          accent: 'var(--sidebar-accent)',
+          'accent-foreground': 'var(--sidebar-accent-foreground)',
+          border: 'var(--sidebar-border)',
+          ring: 'var(--sidebar-ring)'
         },
         theme: {
-          'background-from': 'hsl(var(--theme-background-from))',
-          'background-via': 'hsl(var(--theme-background-via))',
-          'background-to': 'hsl(var(--theme-background-to))',
-          'card-bg': 'hsl(var(--theme-card-bg))',
-          'card-border': 'hsl(var(--theme-card-border))',
-          'text-primary': 'hsl(var(--theme-text-primary))',
-          'text-secondary': 'hsl(var(--theme-text-secondary))',
-          'text-muted': 'hsl(var(--theme-text-muted))',
-          'accent': 'hsl(var(--theme-accent))',
-          'accent-hover': 'hsl(var(--theme-accent-hover))',
-          'progress': 'hsl(var(--theme-progress))',
-          'progress-bg': 'hsl(var(--theme-progress-bg))',
-          'input-bg': 'hsl(var(--theme-input-bg))',
-          'input-border': 'hsl(var(--theme-input-border))',
-          'task-accent': 'hsl(var(--theme-task-accent))',
-          'task-bg': 'hsl(var(--theme-task-bg))',
-          'task-border': 'hsl(var(--theme-task-border))',
-          'task-text': 'hsl(var(--theme-task-text))'
+          'background-from': 'var(--theme-background-from)',
+          'background-via': 'var(--theme-background-via)',
+          'background-to': 'var(--theme-background-to)',
+          'card-bg': 'var(--theme-card-bg)',
+          'card-border': 'var(--theme-card-border)',
+          'text-primary': 'var(--theme-text-primary)',
+          'text-secondary': 'var(--theme-text-secondary)',
+          'text-muted': 'var(--theme-text-muted)',
+          'accent': 'var(--theme-accent)',
+          'accent-hover': 'var(--theme-accent-hover)',
+          'progress': 'var(--theme-progress)',
+          'progress-bg': 'var(--theme-progress-bg)',
+          'input-bg': 'var(--theme-input-bg)',
+          'input-border': 'var(--theme-input-border)',
+          'task-accent': 'var(--theme-task-accent)',
+          'task-bg': 'var(--theme-task-bg)',
+          'task-border': 'var(--theme-task-border)',
+          'task-text': 'var(--theme-task-text)',
+          'bubblegum-light': 'var(--theme-bubblegum-light)',
+          'bubblegum-medium': 'var(--theme-bubblegum-medium)',
+          'bubblegum-deep': 'var(--theme-bubblegum-deep)',
+          'bubblegum-pastel': 'var(--theme-bubblegum-pastel)',
+          'bubblegum-vibrant': 'var(--theme-bubblegum-vibrant)'
         },
         // === ORIGINAL PALETTE WITH #0a9396 TEAL EMPHASIS ===
         sky_blue: {
@@ -216,11 +221,11 @@ const config: Config = {
         'none': 'none',
         // Premium shadow layers for cards
         'premium-xs': '0 1px 2px 0 rgba(0, 0, 0.05), 0 1px 3px 0 rgba(0, 0, 0, 0.06)',
-        'premium-sm': '0 2px 4px 0 rgba(0, 0, 0, 0.06), 0 4px 6px -1px rgba(0, 0, 0.08)',
-        'premium-md': '0 4px 8px 0 rgba(0, 0, 0.08), 0 6px 12px -2px rgba(0, 0, 0.1)',
+        'premium-sm': '0 2px 4px 0 rgba(0, 0, 0, 0.06), 0 4px 6px -1px rgba(0, 0, 0, 0.08)',
+        'premium-md': '0 4px 8px 0 rgba(0, 0, 0, 0.08), 0 6px 12px -2px rgba(0, 0, 0, 0.1)',
         'premium-lg': '0 8px 16px 0 rgba(0, 0, 0, 0.1), 0 12px 24px -4px rgba(0, 0, 0, 0.12)',
-        'premium-xl': '0 16px 32px 0 rgba(0, 0, 0.12), 0 24px 48px -8px rgba(0, 0, 0, 0.15)',
-        'premium-2xl': '0 24px 48px 0 rgba(0, 0, 0, 0.15), 0 32px 64px -12px rgba(0, 0.18)',
+        'premium-xl': '0 16px 32px 0 rgba(0, 0, 0, 0.12), 0 24px 48px -8px rgba(0, 0, 0, 0.15)',
+        'premium-2xl': '0 24px 48px 0 rgba(0, 0, 0, 0.15), 0 32px 64px -12px rgba(0, 0, 0.18)',
         // Soft shadows for light themes
         'soft-xs': '0 1px 2px 0 rgba(0, 0, 0, 0.02), 0 1px 3px 0 rgba(0, 0, 0, 0.03)',
         'soft-sm': '0 2px 4px 0 rgba(0, 0, 0, 0.03), 0 4px 6px -1px rgba(0, 0, 0, 0.04)',
@@ -229,16 +234,25 @@ const config: Config = {
         'soft-xl': '0 16px 32px 0 rgba(0, 0, 0, 0.06), 0 24px 48px -8px rgba(0, 0, 0, 0.08)',
         // Elevated shadows for dark themes
         'elevated-xs': '0 1px 2px 0 rgba(0, 0, 0, 0.15), 0 1px 3px 0 rgba(0, 0, 0, 0.12)',
-        'elevated-sm': '0 2px 4px 0 rgba(0, 0.18), 0 4px 6px -1px rgba(0, 0, 0.15)',
-        'elevated-md': '0 4px 8px 0 rgba(0, 0.2), 0 6px 12px -2px rgba(0, 0, 0, 0.18)',
+        'elevated-sm': '0 2px 4px 0 rgba(0, 0.18), 0 4px 6px -1px rgba(0, 0, 0, 0.15)',
+        'elevated-md': '0 4px 8px 0 rgba(0, 0, 0.2), 0 6px 12px -2px rgba(0, 0, 0, 0.18)',
         'elevated-lg': '0 8px 16px 0 rgba(0, 0, 0, 0.22), 0 12px 24px -4px rgba(0, 0, 0, 0.2)',
         'elevated-xl': '0 16px 32px 0 rgba(0, 0, 0, 0.25), 0 24px 48px -8px rgba(0, 0, 0, 0.22)',
         // Colored shadows using theme variables
-        'theme-xs': '0 1px 2px 0 hsl(var(--theme-accent) / 0.1), 0 1px 3px 0 hsl(var(--theme-accent) / 0.08)',
-        'theme-sm': '0 2px 4px 0 hsl(var(--theme-accent) / 0.12), 0 4px 6px -1px hsl(var(--theme-accent) / 0.1)',
-        'theme-md': '0 4px 8px 0 hsl(var(--theme-accent) / 0.15), 0 6px 12px -2px hsl(var(--theme-accent) / 0.12)',
-        'theme-lg': '0 8px 16px 0 hsl(var(--theme-accent) / 0.18), 0 12px 24px -4px hsl(var(--theme-accent) / 0.15)',
-        'theme-xl': '0 16px 32px 0 hsl(var(--theme-accent) / 0.2), 0 24px 48px -8px hsl(var(--theme-accent) / 0.18)',
+        'theme-xs': '0 1px 2px 0 var(--theme-accent), 0 1px 3px 0 var(--theme-accent)',
+        'theme-sm': '0 2px 4px 0 var(--theme-accent), 0 4px 6px -1px var(--theme-accent)',
+        'theme-md': '0 4px 8px 0 var(--theme-accent), 0 6px 12px -2px var(--theme-accent)',
+        'theme-lg': '0 8px 16px 0 var(--theme-accent), 0 12px 24px -4px var(--theme-accent)',
+        'theme-xl': '0 16px 32px 0 var(--theme-accent), 0 24px 48px -8px var(--theme-accent)',
+        // Use new shadow variables from OKLCH theme
+        'shadow-2xs': 'var(--shadow-2xs)',
+        'shadow-xs': 'var(--shadow-xs)',
+        'shadow-sm': 'var(--shadow-sm)',
+        'shadow': 'var(--shadow)',
+        'shadow-md': 'var(--shadow-md)',
+        'shadow-lg': 'var(--shadow-lg)',
+        'shadow-xl': 'var(--shadow-xl)',
+        'shadow-2xl': 'var(--shadow-2xl)',
       },
       keyframes: {
         'accordion-down': {
@@ -295,13 +309,13 @@ const config: Config = {
         },
         'pulse-glow': {
           '0%': {
-            boxShadow: '0 0 5px hsl(var(--theme-accent) / 0.5)'
+            boxShadow: '0 0 5px var(--theme-accent)'
           },
           '50%': {
-            boxShadow: '0 20px hsl(var(--theme-accent) / 0.8)'
+            boxShadow: '0 20px var(--theme-accent)'
           },
           '100%': {
-            boxShadow: '0 0 5px hsl(var(--theme-accent) / 0.5)'
+            boxShadow: '0 0 5px var(--theme-accent)'
           }
         },
         'shake': {
@@ -318,15 +332,15 @@ const config: Config = {
         'success-celebration': {
           '0%': {
             transform: 'scale(1)',
-            boxShadow: '0 0 hsl(var(--theme-progress) / 0.7)'
+            boxShadow: '0 0 var(--theme-progress)'
           },
           '50%': {
             transform: 'scale(1.05)',
-            boxShadow: '0 0 10px hsl(var(--theme-progress) / 0.3)'
+            boxShadow: '0 0 10px var(--theme-progress)'
           },
           '100%': {
             transform: 'scale(1)',
-            boxShadow: '0 0 0 20px hsl(var(--theme-progress) / 0)'
+            boxShadow: '0 0 0 20px transparent'
           }
         }
       },

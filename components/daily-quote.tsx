@@ -14,7 +14,7 @@ export function DailyQuote() {
 
   return (
     <div
-          className="w-full card-premium-glass rounded-xl p-4 sm:p-5 group hover:bg-theme-card-bg/40 transition-all duration-200"
+          className="w-full card-premium-glass rounded-xl p-4 sm:p-5 group hover:bg-secondary/40 transition-all duration-200"
         >
       <div className="flex items-center gap-3 sm:gap-4">
         <div className="flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 bg-theme-task-bg/20 rounded-lg">

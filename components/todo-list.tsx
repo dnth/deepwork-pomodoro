@@ -13,7 +13,6 @@ import { useSlidingIndicator } from "@/hooks/use-sliding-indicator"
 import { useState, useCallback } from "react"
 
 
-const ACCENT_COLOR = 'hsl(var(--theme-accent))'
 
 const TASK_TYPE_ORDER = ["deep", "focus", "quick"] as const
 const TASK_TYPE_PRIORITY: Record<string, number> = { deep: 0, focus: 1, quick: 2 }
@@ -113,8 +112,8 @@ const TodoItem: React.FC<{
 }) => {
   const tagConfig = taskTagConfig[todo.tag];
   const baseClasses = isCompleted
-    ? "flex items-center gap-2 p-2 bg-theme-input-bg/30 border border-theme-input-border/40 rounded-lg hover:bg-theme-card-bg/30 transition-colors group"
-    : "flex items-center gap-3 p-3 bg-theme-input-bg/50 border border-theme-input-border/60 rounded-lg hover:bg-theme-card-bg/40 transition-colors group";
+    ? "flex items-center gap-2 p-2 bg-theme-input-bg/30 border border-theme-input-border/40 rounded-lg hover:bg-secondary/30 transition-colors group"
+    : "flex items-center gap-3 p-3 bg-theme-input-bg/50 border border-theme-input-border/60 rounded-lg hover:bg-secondary/40 transition-colors group";
   const draggableClasses = `${baseClasses} ${dragOverId === todo.id ? "ring-2 ring-theme-accent/60" : ""}`;
 
   return (
@@ -165,8 +164,8 @@ const TodoItem: React.FC<{
               {"deep" in taskTagConfig ? (
                 <ToggleGroupItem
                   value="deep"
-                  className="data-[state=on]:text-theme-text-primary text-label rounded-lg px-2 py-1 hover:bg-theme-card-bg/40 hover:text-theme-text-primary"
-                  style={editingTag === 'deep' ? { backgroundColor: ACCENT_COLOR } : undefined}
+                  className="data-[state=on]:text-theme-text-primary text-label rounded-lg px-2 py-1 hover:bg-secondary hover:text-secondary-foreground"
+                  style={editingTag === 'deep' ? { backgroundColor: 'var(--theme-accent)' } : undefined}
                   aria-label="Deep Work 50 minutes"
                 >
                   {taskTagConfig.deep.symbol}&nbsp;50m
@@ -174,16 +173,16 @@ const TodoItem: React.FC<{
               ) : null}
               <ToggleGroupItem
                 value="focus"
-                className="data-[state=on]:text-theme-text-primary text-label rounded-lg px-2 py-1 hover:bg-theme-card-bg/40 hover:text-theme-text-primary"
-                style={editingTag === 'focus' ? { backgroundColor: ACCENT_COLOR } : undefined}
+                className="data-[state=on]:text-theme-text-primary text-label rounded-lg px-2 py-1 hover:bg-secondary hover:text-secondary-foreground"
+                style={editingTag === 'focus' ? { backgroundColor: 'var(--theme-accent)' } : undefined}
                 aria-label="Focus 25 minutes"
               >
                 {taskTagConfig.focus.symbol}&nbsp;25m
               </ToggleGroupItem>
               <ToggleGroupItem
                 value="quick"
-                className="data-[state=on]:text-theme-text-primary text-label rounded-lg px-2 py-1 hover:bg-theme-card-bg/40 hover:text-theme-text-primary"
-                style={editingTag === 'quick' ? { backgroundColor: ACCENT_COLOR } : undefined}
+                className="data-[state=on]:text-theme-text-primary text-label rounded-lg px-2 py-1 hover:bg-secondary hover:text-secondary-foreground"
+                style={editingTag === 'quick' ? { backgroundColor: 'var(--theme-accent)' } : undefined}
                 aria-label="Quick 5 minutes"
               >
                 {taskTagConfig.quick.symbol}&nbsp;5m
@@ -194,8 +193,8 @@ const TodoItem: React.FC<{
               <Button
                 onClick={onSaveEditing}
                 size="sm"
-                className="text-theme-text-primary rounded-lg px-3"
-                style={{ backgroundColor: ACCENT_COLOR }}
+                variant="accent"
+                className="rounded-lg px-3"
               >
                 Save
               </Button>
@@ -445,7 +444,7 @@ export function TodoList() {
                 isShortcutAnimating ? 'animate-slide-indicator animate-pulse-indicator' : ''
               }`}
               style={{
-                backgroundColor: ACCENT_COLOR,
+                backgroundColor: 'var(--theme-accent)',
                 left: indicatorStyle.left,
                 width: indicatorStyle.width,
                 height: '100%'
@@ -461,8 +460,8 @@ export function TodoList() {
               {"deep" in taskTagConfig ? (
                 <ToggleGroupItem
                   value="deep"
-                  className="data-[state=on]:text-theme-text-primary text-caption rounded-md px-2 py-1 relative z-10 hover:bg-theme-card-bg/40 hover:text-theme-text-primary"
-                  style={selectedTag === 'deep' ? { backgroundColor: ACCENT_COLOR } : undefined}
+                  className="data-[state=on]:text-theme-text-primary text-caption rounded-md px-2 py-1 relative z-10 hover:bg-secondary hover:text-secondary-foreground"
+                  style={selectedTag === 'deep' ? { backgroundColor: 'var(--theme-accent)' } : undefined}
                   aria-label="Deep Work 50 minutes"
                 >
                   {taskTagConfig["deep"].symbol}&nbsp;50m
@@ -471,8 +470,8 @@ export function TodoList() {
 
               <ToggleGroupItem
                 value="focus"
-                className="data-[state=on]:text-theme-text-primary text-caption rounded-md px-2 py-1 relative z-10 hover:bg-theme-card-bg/40 hover:text-theme-text-primary"
-                style={selectedTag === 'focus' ? { backgroundColor: ACCENT_COLOR } : undefined}
+                className="data-[state=on]:text-theme-text-primary text-caption rounded-md px-2 py-1 relative z-10 hover:bg-secondary hover:text-secondary-foreground"
+                style={selectedTag === 'focus' ? { backgroundColor: 'var(--theme-accent)' } : undefined}
                 aria-label="Focus 25 minutes"
               >
                 {taskTagConfig["focus"].symbol}&nbsp;25m
@@ -480,8 +479,8 @@ export function TodoList() {
 
               <ToggleGroupItem
                 value="quick"
-                className="data-[state=on]:text-theme-text-primary text-caption rounded-md px-2 py-1 relative z-10 hover:bg-theme-card-bg/40 hover:text-theme-text-primary"
-                style={selectedTag === 'quick' ? { backgroundColor: ACCENT_COLOR } : undefined}
+                className="data-[state=on]:text-theme-text-primary text-caption rounded-md px-2 py-1 relative z-10 hover:bg-secondary hover:text-secondary-foreground"
+                style={selectedTag === 'quick' ? { backgroundColor: 'var(--theme-accent)' } : undefined}
                 aria-label="Quick 5 minutes"
               >
                 {taskTagConfig.quick.symbol}&nbsp;5m
@@ -515,8 +514,8 @@ export function TodoList() {
             <Button
               onClick={handleAddTask}
               aria-label="Add task"
-              className="text-theme-text-primary rounded-md px-3 h-10"
-              style={{ backgroundColor: ACCENT_COLOR }}
+              variant="secondary"
+              className="rounded-md px-3 h-10"
             >
               <Plus className="w-4 h-4" />
               <span className="sr-only">Add</span>

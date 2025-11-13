@@ -19,9 +19,9 @@ const State = React.forwardRef<HTMLDivElement, StateProps>(
           return {
             icon: (
               <div className="flex space-x-2">
-                <div className="w-2 h-2 rounded-full bg-primary animate-bounce [animation-delay:-0.3s]"></div>
-                <div className="w-2 h-2 rounded-full bg-primary animate-bounce [animation-delay:-0.15s]"></div>
-                <div className="w-2 h-2 rounded-full bg-primary animate-bounce"></div>
+                <div className="w-2 h-2 rounded-full bg-[var(--theme-accent)] animate-bounce [animation-delay:-0.3s]"></div>
+                <div className="w-2 h-2 rounded-full bg-[var(--theme-accent)] animate-bounce [animation-delay:-0.15s]"></div>
+                <div className="w-2 h-2 rounded-full bg-[var(--theme-accent)] animate-bounce"></div>
               </div>
             ),
             title: title || "Loading",
@@ -67,7 +67,7 @@ const State = React.forwardRef<HTMLDivElement, StateProps>(
             <h3 className="mt-4 text-lg font-semibold">{stateTitle}</h3>
             <p className="mt-2 text-sm text-muted-foreground">{stateDescription}</p>
             {variant === "error" && retry && (
-              <Button onClick={retry} className="mt-4" variant="default">
+              <Button onClick={retry} className="mt-4" variant="accent">
                 {retryText || "Try again"}
               </Button>
             )}

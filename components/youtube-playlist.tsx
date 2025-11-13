@@ -168,10 +168,10 @@ export function YoutubePlaylist() {
       <div className="flex justify-between items-center mb-6">
         <h2 className="text-base sm:text-lg lg:text-xl font-bold text-theme-text-primary">Ambient Sounds</h2>
         <div className="flex gap-2">
-          <Button onClick={togglePlayPause} variant="ghost" size="sm" className="text-theme-text-muted hover:text-theme-text-primary hover:bg-theme-card-bg/40">
+          <Button onClick={togglePlayPause} variant="ghost" size="sm" className="text-theme-text-muted hover:text-secondary-foreground hover:bg-secondary/40">
             {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
           </Button>
-          <Button onClick={toggleMute} variant="ghost" size="sm" className="text-theme-text-muted hover:text-theme-text-primary hover:bg-theme-card-bg/40">
+          <Button onClick={toggleMute} variant="ghost" size="sm" className="text-theme-text-muted hover:text-secondary-foreground hover:bg-secondary/40">
             {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
           </Button>
         </div>
@@ -193,7 +193,8 @@ export function YoutubePlaylist() {
           />
           <Button
             onClick={handleCustomVideo}
-            className="bg-theme-accent hover:bg-theme-accent-hover text-theme-text-primary rounded-lg px-4 text-caption font-medium"
+            variant="secondary"
+            className="rounded-lg px-4 text-caption font-medium focus-visible:ring-ring hover:bg-secondary/80 text-secondary-foreground"
           >
             Load Video
           </Button>
@@ -211,7 +212,7 @@ export function YoutubePlaylist() {
             className={`h-24 flex flex-col items-center justify-center gap-2 rounded-lg border transition-all duration-200 hover:scale-102 ${
               activeCategory === category.id
                 ? `bg-theme-task-bg/30 border-theme-task-border text-theme-task-text shadow-lg shadow-theme-task-bg/20`
-                : `bg-theme-card-bg border-theme-card-border hover:bg-theme-card-bg hover:border-theme-accent/30 text-theme-text-secondary hover:text-theme-text-primary shadow-sm hover:shadow-md`
+                : `bg-theme-card-bg border-theme-card-border hover:bg-secondary/40 hover:border-theme-accent/30 text-theme-text-secondary hover:text-secondary-foreground shadow-sm hover:shadow-md`
             }`}
           >
             <div className="w-5 h-5 sm:w-6 sm:h-6">{category.icon}</div>

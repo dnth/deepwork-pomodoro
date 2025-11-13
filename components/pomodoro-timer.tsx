@@ -20,7 +20,6 @@ const presetConfig = {
 
 // Presets now map directly to modes
 
-const ACCENT_COLOR = 'hsl(var(--theme-accent))'
 
 export function PomodoroTimer() {
   const { settings } = useSettings()
@@ -161,7 +160,7 @@ export function PomodoroTimer() {
         <div
           className="absolute top-0 rounded-md transition-all duration-300 ease-in-out z-0 shadow-lg"
           style={{
-            backgroundColor: ACCENT_COLOR,
+            backgroundColor: 'var(--theme-accent)',
             left: indicatorStyle.left,
             width: indicatorStyle.width,
             height: '100%'
@@ -178,8 +177,8 @@ export function PomodoroTimer() {
             <ToggleGroupItem
               key={p.key}
               value={p.key}
-              className="flex-1 rounded-md p-3 relative z-10 data-[state=on]:text-theme-text-primary data-[state=on]:shadow-lg text-theme-text-secondary hover:text-theme-text-primary hover:bg-theme-card-bg/40"
-              style={selectedPreset === p.key ? { backgroundColor: ACCENT_COLOR } : {}}
+              className="flex-1 rounded-md p-3 relative z-10 data-[state=on]:text-theme-text-primary data-[state=on]:shadow-lg text-theme-text-secondary hover:text-secondary-foreground hover:bg-secondary"
+              style={selectedPreset === p.key ? { backgroundColor: 'var(--theme-accent)' } : {}}
               aria-label={`${p.label} ${presetConfig[p.key as Preset].minutes} minutes`}
             >
               {p.emoji} {p.label}
@@ -253,7 +252,7 @@ export function PomodoroTimer() {
                   strokeDashoffset={`${2 * Math.PI * 54 * (1 - progressPercentage / 100)}`}
                   className="text-theme-progress drop-shadow-lg"
                   strokeLinecap="round"
-                  filter="drop-shadow(0 0 8px hsl(var(--theme-progress)/0.5))"
+                  filter="drop-shadow(0 0 8px var(--theme-progress))"
                 />
               </svg>
               
@@ -271,8 +270,8 @@ export function PomodoroTimer() {
         <Button
           onClick={isRunning ? pauseTimer : startTimer}
           size="lg"
-          className="hover:bg-theme-accent-hover text-theme-text-primary px-6 py-3 rounded-lg shadow-lg"
-          style={{ backgroundColor: ACCENT_COLOR }}
+          variant="secondary"
+          className="px-6 py-3 rounded-lg shadow-lg focus-visible:ring-ring hover:bg-secondary/80 text-secondary-foreground"
         >
           {isRunning ? <Pause className="w-5 h-5 mr-2" /> : <Play className="w-5 h-5 mr-2" />}
           {isRunning ? "Pause" : "Start"}
@@ -283,9 +282,9 @@ export function PomodoroTimer() {
             resetTimer()
             resetCompletedToday()
           }}
-          variant="outline"
+          variant="secondary"
           size="lg"
-          className="border-theme-input-border text-theme-text-secondary hover:text-theme-text-primary hover:bg-theme-card-bg/40 px-4 py-3 rounded-lg bg-transparent"
+          className="px-4 py-3 rounded-lg shadow-lg focus-visible:ring-ring hover:bg-secondary/80 text-secondary-foreground"
         >
           <RotateCcw className="w-4 h-4 mr-2" />
           Reset

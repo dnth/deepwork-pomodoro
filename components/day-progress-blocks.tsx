@@ -70,38 +70,38 @@ export function DayProgressBar() {
     
     if (percentage > 0.8) {
       // Pure green
-      return { background: 'linear-gradient(to right, hsl(var(--theme-accent)), hsl(var(--theme-accent-hover)))' }
+      return { background: 'linear-gradient(to right, var(--theme-accent), var(--theme-accent-hover))' }
     } else if (percentage > 0.6) {
       // Green to yellow-green
       const greenMix = (percentage - 0.6) / 0.2
       return { 
         background: `linear-gradient(to right,
-          hsl(var(--theme-accent)),
-          hsl(var(--theme-progress)))`
+          var(--theme-accent),
+          var(--theme-progress))`
       }
     } else if (percentage > 0.4) {
       // Yellow-green to yellow
       const yellowMix = (percentage - 0.4) / 0.2
       return { 
         background: `linear-gradient(to right,
-          hsl(var(--theme-progress)),
-          hsl(var(--theme-accent)))`
+          var(--theme-progress),
+          var(--theme-accent))`
       }
     } else if (percentage > 0.2) {
       // Yellow to orange
       const orangeMix = (percentage - 0.2) / 0.2
       return { 
         background: `linear-gradient(to right,
-          hsl(var(--theme-progress)),
-          hsl(var(--theme-text-secondary)))`
+          var(--theme-progress),
+          var(--theme-text-secondary))`
       }
     } else {
       // Orange to red
       const redMix = percentage / 0.2
       return { 
         background: `linear-gradient(to right,
-          hsl(var(--theme-text-secondary)),
-          hsl(var(--theme-text-muted)))`
+          var(--theme-text-secondary),
+          var(--theme-text-muted))`
       }
     }
   }
